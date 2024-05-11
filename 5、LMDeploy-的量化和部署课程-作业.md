@@ -3,7 +3,7 @@
 
 离线转换需要在启动服务之前，将模型转为 lmdeploy TurboMind 的格式
 ```
-lmdeploy convert internlm-chat-7b  /root/share/temp/model_repos/internlm-chat-7b/
+lmdeploy convert internlm2-chat-1_8b  /root/share/temp/model_repos/internlm2-chat-1_8b/
 ```
 
 TurboMind 推理
